@@ -1,0 +1,1318 @@
+{
+  "rule_accuracy": 1.0,
+  "class_counts": {
+    "Move-Forward": 2205,
+    "Sharp-Right-Turn": 2097,
+    "Slight-Right-Turn": 826,
+    "Slight-Left-Turn": 328
+  },
+  "runs": [
+    {
+      "block": 0,
+      "method": "all 24",
+      "n_sensors": 24,
+      "sensors": [
+        "US1",
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US6",
+        "US7",
+        "US8",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US16",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 16,
+      "cv": 0.9791,
+      "test": 0.9778,
+      "subsets_scored": 0
+    },
+    {
+      "block": 0,
+      "method": "rule sensors",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 0,
+      "cv": 0.9864,
+      "test": 0.9796,
+      "subsets_scored": 0
+    },
+    {
+      "block": 0,
+      "method": "importance 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9212,
+      "test": 0.9463,
+      "subsets_scored": 0
+    },
+    {
+      "block": 0,
+      "method": "forward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US13",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9698,
+      "test": 0.9633,
+      "subsets_scored": 90
+    },
+    {
+      "block": 0,
+      "method": "backward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9684,
+      "test": 0.9677,
+      "subsets_scored": 290
+    },
+    {
+      "block": 0,
+      "method": "GA max 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US13",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9698,
+      "test": 0.9633,
+      "subsets_scored": 1252
+    },
+    {
+      "block": 0,
+      "method": "random 4, GA budget",
+      "n_sensors": 4,
+      "sensors": [
+        "US13",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9698,
+      "test": 0.9633,
+      "subsets_scored": 1252
+    },
+    {
+      "block": 0,
+      "method": "importance 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US14",
+        "US15",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 3,
+      "cv": 0.9725,
+      "test": 0.9558,
+      "subsets_scored": 0
+    },
+    {
+      "block": 0,
+      "method": "forward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 1,
+      "cv": 0.9883,
+      "test": 0.9722,
+      "subsets_scored": 164
+    },
+    {
+      "block": 0,
+      "method": "backward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US2",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9882,
+      "test": 0.9733,
+      "subsets_scored": 264
+    },
+    {
+      "block": 0,
+      "method": "GA max 8",
+      "n_sensors": 6,
+      "sensors": [
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 0,
+      "cv": 0.9892,
+      "test": 0.9739,
+      "subsets_scored": 1460
+    },
+    {
+      "block": 0,
+      "method": "random 8, GA budget",
+      "n_sensors": 8,
+      "sensors": [
+        "US3",
+        "US9",
+        "US12",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US23"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 3,
+      "cv": 0.9783,
+      "test": 0.9694,
+      "subsets_scored": 1460
+    },
+    {
+      "block": 0,
+      "method": "GA no limit",
+      "n_sensors": 12,
+      "sensors": [
+        "US4",
+        "US6",
+        "US8",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US21"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 4,
+      "cv": 0.9873,
+      "test": 0.9734,
+      "subsets_scored": 1454
+    },
+    {
+      "block": 1,
+      "method": "all 24",
+      "n_sensors": 24,
+      "sensors": [
+        "US1",
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US6",
+        "US7",
+        "US8",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US16",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 16,
+      "cv": 0.9808,
+      "test": 0.9446,
+      "subsets_scored": 0
+    },
+    {
+      "block": 1,
+      "method": "rule sensors",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 0,
+      "cv": 0.9762,
+      "test": 0.9476,
+      "subsets_scored": 0
+    },
+    {
+      "block": 1,
+      "method": "importance 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9312,
+      "test": 0.8395,
+      "subsets_scored": 0
+    },
+    {
+      "block": 1,
+      "method": "forward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9706,
+      "test": 0.9187,
+      "subsets_scored": 90
+    },
+    {
+      "block": 1,
+      "method": "backward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9706,
+      "test": 0.9187,
+      "subsets_scored": 290
+    },
+    {
+      "block": 1,
+      "method": "GA max 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9706,
+      "test": 0.9187,
+      "subsets_scored": 1291
+    },
+    {
+      "block": 1,
+      "method": "random 4, GA budget",
+      "n_sensors": 4,
+      "sensors": [
+        "US14",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9497,
+      "test": 0.8836,
+      "subsets_scored": 1291
+    },
+    {
+      "block": 1,
+      "method": "importance 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9765,
+      "test": 0.9512,
+      "subsets_scored": 0
+    },
+    {
+      "block": 1,
+      "method": "forward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US21"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9876,
+      "test": 0.9434,
+      "subsets_scored": 164
+    },
+    {
+      "block": 1,
+      "method": "backward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US24"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9888,
+      "test": 0.9482,
+      "subsets_scored": 264
+    },
+    {
+      "block": 1,
+      "method": "GA max 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US22",
+        "US24"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.988,
+      "test": 0.9539,
+      "subsets_scored": 1441
+    },
+    {
+      "block": 1,
+      "method": "random 8, GA budget",
+      "n_sensors": 8,
+      "sensors": [
+        "US3",
+        "US8",
+        "US12",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US21"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 3,
+      "cv": 0.9825,
+      "test": 0.9326,
+      "subsets_scored": 1441
+    },
+    {
+      "block": 1,
+      "method": "GA no limit",
+      "n_sensors": 16,
+      "sensors": [
+        "US1",
+        "US3",
+        "US4",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 8,
+      "cv": 0.9924,
+      "test": 0.9482,
+      "subsets_scored": 1420
+    },
+    {
+      "block": 2,
+      "method": "all 24",
+      "n_sensors": 24,
+      "sensors": [
+        "US1",
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US6",
+        "US7",
+        "US8",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US16",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 16,
+      "cv": 0.9635,
+      "test": 0.9948,
+      "subsets_scored": 0
+    },
+    {
+      "block": 2,
+      "method": "rule sensors",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 0,
+      "cv": 0.9736,
+      "test": 0.998,
+      "subsets_scored": 0
+    },
+    {
+      "block": 2,
+      "method": "importance 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9054,
+      "test": 0.9491,
+      "subsets_scored": 0
+    },
+    {
+      "block": 2,
+      "method": "forward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US18",
+        "US19"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9239,
+      "test": 0.9107,
+      "subsets_scored": 90
+    },
+    {
+      "block": 2,
+      "method": "backward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9584,
+      "test": 0.9834,
+      "subsets_scored": 290
+    },
+    {
+      "block": 2,
+      "method": "GA max 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9584,
+      "test": 0.9834,
+      "subsets_scored": 1266
+    },
+    {
+      "block": 2,
+      "method": "random 4, GA budget",
+      "n_sensors": 4,
+      "sensors": [
+        "US13",
+        "US15",
+        "US19",
+        "US21"
+      ],
+      "rule_sensors_found": 3,
+      "other_sensors": 1,
+      "cv": 0.9224,
+      "test": 0.9331,
+      "subsets_scored": 1266
+    },
+    {
+      "block": 2,
+      "method": "importance 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US14",
+        "US15",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 3,
+      "cv": 0.9579,
+      "test": 0.9809,
+      "subsets_scored": 0
+    },
+    {
+      "block": 2,
+      "method": "forward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US2",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9797,
+      "test": 0.9974,
+      "subsets_scored": 164
+    },
+    {
+      "block": 2,
+      "method": "backward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US17",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 1,
+      "cv": 0.9748,
+      "test": 0.9934,
+      "subsets_scored": 264
+    },
+    {
+      "block": 2,
+      "method": "GA max 8",
+      "n_sensors": 6,
+      "sensors": [
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 0,
+      "cv": 0.9805,
+      "test": 0.998,
+      "subsets_scored": 1435
+    },
+    {
+      "block": 2,
+      "method": "random 8, GA budget",
+      "n_sensors": 8,
+      "sensors": [
+        "US3",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US21"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9699,
+      "test": 0.9895,
+      "subsets_scored": 1435
+    },
+    {
+      "block": 2,
+      "method": "GA no limit",
+      "n_sensors": 16,
+      "sensors": [
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US11",
+        "US12",
+        "US14",
+        "US15",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 9,
+      "cv": 0.9796,
+      "test": 0.9966,
+      "subsets_scored": 1414
+    },
+    {
+      "block": 3,
+      "method": "all 24",
+      "n_sensors": 24,
+      "sensors": [
+        "US1",
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US6",
+        "US7",
+        "US8",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US16",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 16,
+      "cv": 0.9774,
+      "test": 0.9848,
+      "subsets_scored": 0
+    },
+    {
+      "block": 3,
+      "method": "rule sensors",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 0,
+      "cv": 0.9815,
+      "test": 0.9919,
+      "subsets_scored": 0
+    },
+    {
+      "block": 3,
+      "method": "importance 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9154,
+      "test": 0.9692,
+      "subsets_scored": 0
+    },
+    {
+      "block": 3,
+      "method": "forward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9648,
+      "test": 0.9618,
+      "subsets_scored": 90
+    },
+    {
+      "block": 3,
+      "method": "backward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9648,
+      "test": 0.9618,
+      "subsets_scored": 290
+    },
+    {
+      "block": 3,
+      "method": "GA max 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9648,
+      "test": 0.9618,
+      "subsets_scored": 1290
+    },
+    {
+      "block": 3,
+      "method": "random 4, GA budget",
+      "n_sensors": 4,
+      "sensors": [
+        "US11",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9342,
+      "test": 0.9627,
+      "subsets_scored": 1290
+    },
+    {
+      "block": 3,
+      "method": "importance 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US14",
+        "US15",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 3,
+      "cv": 0.9584,
+      "test": 0.9827,
+      "subsets_scored": 0
+    },
+    {
+      "block": 3,
+      "method": "forward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US2",
+        "US5",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9829,
+      "test": 0.9929,
+      "subsets_scored": 164
+    },
+    {
+      "block": 3,
+      "method": "backward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US8",
+        "US11",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 1,
+      "cv": 0.9829,
+      "test": 0.999,
+      "subsets_scored": 264
+    },
+    {
+      "block": 3,
+      "method": "GA max 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US11",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 1,
+      "cv": 0.9852,
+      "test": 0.999,
+      "subsets_scored": 1449
+    },
+    {
+      "block": 3,
+      "method": "random 8, GA budget",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US4",
+        "US12",
+        "US14",
+        "US15",
+        "US19",
+        "US20",
+        "US21"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 3,
+      "cv": 0.9771,
+      "test": 0.9909,
+      "subsets_scored": 1449
+    },
+    {
+      "block": 3,
+      "method": "GA no limit",
+      "n_sensors": 12,
+      "sensors": [
+        "US3",
+        "US5",
+        "US7",
+        "US9",
+        "US11",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US23"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 5,
+      "cv": 0.983,
+      "test": 0.998,
+      "subsets_scored": 1436
+    },
+    {
+      "block": 4,
+      "method": "all 24",
+      "n_sensors": 24,
+      "sensors": [
+        "US1",
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US6",
+        "US7",
+        "US8",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US16",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 16,
+      "cv": 0.9661,
+      "test": 0.9855,
+      "subsets_scored": 0
+    },
+    {
+      "block": 4,
+      "method": "rule sensors",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 8,
+      "other_sensors": 0,
+      "cv": 0.9761,
+      "test": 0.9901,
+      "subsets_scored": 0
+    },
+    {
+      "block": 4,
+      "method": "importance 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9185,
+      "test": 0.9399,
+      "subsets_scored": 0
+    },
+    {
+      "block": 4,
+      "method": "forward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9608,
+      "test": 0.9788,
+      "subsets_scored": 90
+    },
+    {
+      "block": 4,
+      "method": "backward 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US13",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9562,
+      "test": 0.9804,
+      "subsets_scored": 290
+    },
+    {
+      "block": 4,
+      "method": "GA max 4",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9608,
+      "test": 0.9788,
+      "subsets_scored": 1234
+    },
+    {
+      "block": 4,
+      "method": "random 4, GA budget",
+      "n_sensors": 4,
+      "sensors": [
+        "US12",
+        "US15",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 4,
+      "other_sensors": 0,
+      "cv": 0.9608,
+      "test": 0.9788,
+      "subsets_scored": 1234
+    },
+    {
+      "block": 4,
+      "method": "importance 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US12",
+        "US14",
+        "US15",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US23"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9724,
+      "test": 0.9912,
+      "subsets_scored": 0
+    },
+    {
+      "block": 4,
+      "method": "forward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US1",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 1,
+      "cv": 0.9816,
+      "test": 0.9913,
+      "subsets_scored": 164
+    },
+    {
+      "block": 4,
+      "method": "backward 8",
+      "n_sensors": 8,
+      "sensors": [
+        "US11",
+        "US13",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US23"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 1,
+      "cv": 0.9768,
+      "test": 0.9912,
+      "subsets_scored": 264
+    },
+    {
+      "block": 4,
+      "method": "GA max 8",
+      "n_sensors": 7,
+      "sensors": [
+        "US2",
+        "US12",
+        "US14",
+        "US15",
+        "US19",
+        "US20",
+        "US21"
+      ],
+      "rule_sensors_found": 5,
+      "other_sensors": 2,
+      "cv": 0.9734,
+      "test": 0.9883,
+      "subsets_scored": 1441
+    },
+    {
+      "block": 4,
+      "method": "random 8, GA budget",
+      "n_sensors": 8,
+      "sensors": [
+        "US5",
+        "US11",
+        "US13",
+        "US14",
+        "US15",
+        "US19",
+        "US20",
+        "US24"
+      ],
+      "rule_sensors_found": 6,
+      "other_sensors": 2,
+      "cv": 0.9737,
+      "test": 0.9871,
+      "subsets_scored": 1441
+    },
+    {
+      "block": 4,
+      "method": "GA no limit",
+      "n_sensors": 16,
+      "sensors": [
+        "US1",
+        "US3",
+        "US4",
+        "US5",
+        "US7",
+        "US8",
+        "US10",
+        "US11",
+        "US12",
+        "US14",
+        "US15",
+        "US18",
+        "US19",
+        "US20",
+        "US22",
+        "US23"
+      ],
+      "rule_sensors_found": 7,
+      "other_sensors": 9,
+      "cv": 0.9779,
+      "test": 0.9878,
+      "subsets_scored": 1451
+    }
+  ]
+}
