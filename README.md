@@ -68,7 +68,7 @@ The best cross-validation score rose from 0.822 to 0.950 by generation 6, then s
 ## Run it
 
 ```bash
-git clone https://github.com/Dharun235/ga-or-greedy && cd ga-or-greedy
+git clone https://github.com/Dharun235/robot-sensor-selection && cd robot-sensor-selection
 uv venv --python 3.12 && uv pip install -r requirements.txt
 .venv/bin/python select_sensors.py
 ```
