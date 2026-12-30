@@ -2,3 +2,4 @@ sklearn-genetic-opt==0.18.0
 scikit-learn==1.10.0
 pandas
 matplotlib
+seaborn
